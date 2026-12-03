@@ -976,7 +976,7 @@ THEME_BOOT = ("(function(){try{var t=localStorage.getItem('cp-theme');"
 def page():
     tabs = [("itinerary", "Itinerary"), ("days", "Day by day"), ("maps", "Maps"), ("ship", "The ship"), ("money", "Money"), ("budget", "Budget"), ("todo", "To do")]
     return f"""<!DOCTYPE html>
-<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive, noai, noimageai"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cindy &amp; Paul in the Caribbean</title>
 <meta name="description" content="Cindy and Paul's Exotic Caribbean In Depth cruise on Seabourn Ovation, January 2027: itinerary, day plans, maps, ship guide and planning to-do list.">
 <meta name="theme-color" content="#0f8f9e">
